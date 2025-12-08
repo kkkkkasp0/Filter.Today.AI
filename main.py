@@ -20,7 +20,7 @@ emotion_map = {
     "설렘": "EXCITEMENT",
     "뿌듯함": "PROUD",
     "차분함": "CALM",
-    "짜증": "STRESS",
+    "스트레스": "STRESS",
     "분노": "ANGER",
     "슬픔": "SADNESS",
     "피곤함": "TIRED"
